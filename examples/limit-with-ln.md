@@ -3,7 +3,7 @@
 **Problem:** find
 
 ```math
-\lim_{x \to \infty} \left(1+\frac{4}{x}\right)^{2x}
+\rule[-1.4em]{0pt}{3.6em} \lim_{x \to \infty} \left(1+\frac{4}{x}\right)^{2x}
 ```
 
 **Plan:** the power is in the way, so use ln to bring it down. Find the limit of that, then undo the ln at the end.
@@ -12,21 +12,25 @@
 
 As x gets huge, the inside gets close to 1 and the power gets huge. A base near 1 pulls the answer toward 1, but a huge power pushes it up. We can't tell who wins just by looking.
 
+---
+
 ## Step 2: Name it y and take ln of both sides
 
 ```math
-y \;=\; \left(1+\frac{4}{x}\right)^{2x}
+\rule[-1.4em]{0pt}{3.6em} y \enspace=\enspace \left(1+\frac{4}{x}\right)^{2x}
 ```
 
 ```math
-\ln y \;=\; \ln\left[\left(1+\frac{4}{x}\right)^{2x}\right]
+\rule[-1.4em]{0pt}{3.6em} \ln y \enspace=\enspace \ln\left[\left(1+\frac{4}{x}\right)^{2x}\right]
 ```
 
 **Why ln?** It lets a power come down to the front:
 
 ```math
-\ln y \;=\; 2x \;\times\; \ln\left(1+\frac{4}{x}\right)
+\rule[-1.4em]{0pt}{3.6em} \ln y \enspace=\enspace 2x \enspace\times\enspace \ln\left(1+\frac{4}{x}\right)
 ```
+
+---
 
 ## Step 3: Turn the multiplication into a fraction
 
@@ -35,63 +39,69 @@ Now the first piece goes to infinity and the second goes to ln(1), which is 0. L
 Multiplying by x is the same as dividing by its reciprocal:
 
 ```math
-\ln y \;=\; \frac{\;2 \;\times\; \ln\left(1+\dfrac{4}{x}\right)\;}{\;\dfrac{1}{x}\;}
+\rule[-1.4em]{0pt}{3.6em} \ln y \enspace=\enspace \frac{\;2 \enspace\times\enspace \ln\left(1+\dfrac{4}{x}\right)\;}{\;\dfrac{1}{x}\;}
 ```
 
 The top and the bottom both go to 0 now, so L'Hôpital's Rule is allowed. We differentiate the top and the bottom **separately**.
+
+---
 
 ## Step 4: Differentiate the top
 
 Name the pieces:
 
 ```math
-\text{outside} \;=\; 2 \;\times\; \ln\left(\;\;\right)
+\rule[-1.4em]{0pt}{3.6em} \text{outside} \enspace=\enspace 2 \enspace\times\enspace \ln\left(\;\;\right)
 ```
 
 ```math
-\text{inside} \;=\; 1+\frac{4}{x}
+\rule[-1.4em]{0pt}{3.6em} \text{inside} \enspace=\enspace 1+\frac{4}{x}
 ```
 
 The derivative of ln is 1 over whatever is inside, so the outside gives:
 
 ```math
-\frac{2}{\;1+\dfrac{4}{x}\;}
+\rule[-1.4em]{0pt}{3.6em} \frac{2}{\;1+\dfrac{4}{x}\;}
 ```
 
 For the inside, write it as a power first, then bring the power down:
 
 ```math
-1+4x^{-1} \;\;\longrightarrow\;\; -4x^{-2} \;=\; \frac{-4}{x^{2}}
+\rule[-1.4em]{0pt}{3.6em} 1+4x^{-1} \enspace\longrightarrow\enspace -4x^{-2} \enspace=\enspace \frac{-4}{x^{2}}
 ```
 
 Multiply the two results:
 
 ```math
-\text{top}' \;=\; \frac{2}{\;1+\dfrac{4}{x}\;} \;\times\; \frac{-4}{x^{2}}
+\rule[-1.4em]{0pt}{3.6em} \text{top}' \enspace=\enspace \frac{2}{\;1+\dfrac{4}{x}\;} \enspace\times\enspace \frac{-4}{x^{2}}
 ```
+
+---
 
 ## Step 5: Differentiate the bottom
 
 ```math
-x^{-1} \;\;\longrightarrow\;\; -x^{-2} \;=\; \frac{-1}{x^{2}}
+\rule[-1.4em]{0pt}{3.6em} x^{-1} \enspace\longrightarrow\enspace -x^{-2} \enspace=\enspace \frac{-1}{x^{2}}
 ```
+
+---
 
 ## Step 6: Put the new top over the new bottom
 
 ```math
-\frac{\;\dfrac{2}{\;1+\dfrac{4}{x}\;} \;\times\; \dfrac{-4}{x^{2}}\;}{\;\dfrac{-1}{x^{2}}\;}
+\rule[-1.4em]{0pt}{3.6em} \frac{\;\dfrac{2}{\;1+\dfrac{4}{x}\;} \enspace\times\enspace \dfrac{-4}{x^{2}}\;}{\;\dfrac{-1}{x^{2}}\;}
 ```
 
 The reciprocal of the bottom fraction is:
 
 ```math
-\frac{-1}{x^{2}} \;\;\longrightarrow\;\; \frac{x^{2}}{-1}
+\rule[-1.4em]{0pt}{3.6em} \frac{-1}{x^{2}} \enspace\longrightarrow\enspace \frac{x^{2}}{-1}
 ```
 
 The top stays the same. Multiply it by that reciprocal:
 
 ```math
-=\; \frac{2}{\;1+\dfrac{4}{x}\;} \;\times\; \frac{-4}{x^{2}} \;\times\; \frac{x^{2}}{-1}
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{2}{\;1+\dfrac{4}{x}\;} \enspace\times\enspace \frac{-4}{x^{2}} \enspace\times\enspace \frac{x^{2}}{-1}
 ```
 
 Cancel:
@@ -101,38 +111,46 @@ Cancel:
 Negative 4 divided by negative 1 is positive 4:
 
 ```math
-=\; \frac{2}{\;1+\dfrac{4}{x}\;} \;\times\; 4
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{2}{\;1+\dfrac{4}{x}\;} \enspace\times\enspace 4
 ```
 
 ```math
-=\; \frac{8}{\;1+\dfrac{4}{x}\;}
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{8}{\;1+\dfrac{4}{x}\;}
 ```
+
+---
 
 ## Step 7: Let x go to infinity
 
 The small fraction on the bottom goes to 0:
 
 ```math
-\frac{8}{\;1+0\;} \;=\; 8
+\rule[-1.4em]{0pt}{3.6em} \frac{8}{\;1+0\;} \enspace=\enspace 8
 ```
+
+---
 
 ## Step 8: Undo the ln
 
 That 8 is where **ln y** goes, not where y goes. To undo ln, make it a power of e:
 
 ```math
-\ln y \;\to\; 8
+\rule[-1.4em]{0pt}{3.6em} \ln y \enspace\to\enspace 8
 ```
 
 ```math
-y \;\to\; e^{8}
+\rule[-1.4em]{0pt}{3.6em} y \enspace\to\enspace e^{8}
 ```
+
+---
 
 ## Answer
 
 ```math
-\lim_{x \to \infty} \left(1+\frac{4}{x}\right)^{2x} \;=\; e^{8}
+\rule[-1.4em]{0pt}{3.6em} \lim_{x \to \infty} \left(1+\frac{4}{x}\right)^{2x} \enspace=\enspace e^{8}
 ```
+
+---
 
 ## Check it with a picture
 

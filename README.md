@@ -15,19 +15,19 @@ I made it because Claude's math was often too compacted to follow, especially fr
 **After:** stacked, one move per line.
 
 ```math
-\frac{\;\dfrac{6}{x}\;}{\;\dfrac{2}{x}\;}
+\rule[-1.4em]{0pt}{3.6em} \frac{\;\dfrac{6}{x}\;}{\;\dfrac{2}{x}\;}
 ```
 
 Flip the bottom fraction (its reciprocal) and multiply:
 
 ```math
-=\; \frac{6}{x} \;\times\; \frac{x}{2}
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{6}{x} \enspace\times\enspace \frac{x}{2}
 ```
 
 Multiply across:
 
 ```math
-=\; \frac{6 \;\times\; x}{x \;\times\; 2}
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{6 \enspace\times\enspace x}{x \enspace\times\enspace 2}
 ```
 
 Cancel the x:
@@ -35,22 +35,23 @@ Cancel the x:
 <p align="center"><img src="examples/cancel-x.png" alt="6 times x over x times 2, with both x crossed out" width="260"></p>
 
 ```math
-=\; \frac{6}{2}
+\rule[-1.4em]{0pt}{3.6em} =\enspace \frac{6}{2}
 ```
 
 ```math
-=\; 3
+\rule[-1.4em]{0pt}{3.6em} =\enspace 3
 ```
 
 ## The rules
 
-1. **Never squash.** Every fraction is stacked and every expression gets its own line.
-2. **Use ×** for multiplication, with space around it.
-3. **One move per line,** with a short note saying what is about to happen.
-4. **Cross out what cancels,** then show what is left.
-5. **Fraction over a fraction:** show it stacked first, then explain the reciprocal.
-6. **Powers and roots:** show the exponents being added or subtracted, and turn roots into powers.
-7. **Derivatives:** use prime notation, and name the pieces before differentiating.
+1. **Give everything room.** Clear space between words and math, around every symbol, and between steps.
+2. **Never squash.** Every fraction is stacked and every expression gets its own line.
+3. **Use ×** for multiplication, with space around it.
+4. **One move per line,** with a short note saying what is about to happen.
+5. **Cross out what cancels,** then show what is left.
+6. **Fraction over a fraction:** show it stacked first, then explain the reciprocal.
+7. **Powers and roots:** show the exponents being added or subtracted, and turn roots into powers.
+8. **Derivatives:** use prime notation, and name the pieces before differentiating.
 
 When a problem needs a proper explanation, Claude also states a plan, explains why each step works, draws an accurate graph if it helps, checks the answer, and asks if you want more detail.
 
