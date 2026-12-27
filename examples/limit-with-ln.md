@@ -96,9 +96,7 @@ The top stays the same. Multiply it by that reciprocal:
 
 Cancel:
 
-```math
-=\; \frac{2}{\;1+\dfrac{4}{x}\;} \;\times\; \frac{-4}{\cancel{x^{2}}} \;\times\; \frac{\cancel{x^{2}}}{-1}
-```
+<p align="center"><img src="cancel-x-squared.png" alt="The same expression with both x squared terms crossed out" width="520"></p>
 
 Negative 4 divided by negative 1 is positive 4:
 

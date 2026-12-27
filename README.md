@@ -32,9 +32,7 @@ Multiply across:
 
 Cancel the x:
 
-```math
-=\; \frac{6 \;\times\; \cancel{x}}{\cancel{x} \;\times\; 2}
-```
+<p align="center"><img src="examples/cancel-x.png" alt="6 times x over x times 2, with both x crossed out" width="260"></p>
 
 ```math
 =\; \frac{6}{2}
