@@ -135,6 +135,7 @@ Draw graphs the way they look in a math class:
 - **Plus-shaped axes:** the x and y axes cross at 0, with arrows on the ends and the letters x and y beside them. Don't use a box with the numbers around the outside.
 - **Numbers on the axes:** label every tick along the axis lines, with a light grid behind.
 - **Even spacing:** use the same scale on both axes so shapes aren't stretched. If the values are too large for that, keep each axis evenly spaced on its own.
+- **Only what's needed:** show the axes, the curves, their equations and whatever the question asks about. Leave out extra dots, coordinates, values and captions unless the explanation uses them.
 - **Nothing overlapping:** keep numbers and labels off the curves. If a label doesn't fit inside a region, put it outside with an arrow.
 - **Colours:** write each equation in the same colour as its curve. Shade regions purple, or another colour that no curve uses.
 

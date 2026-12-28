@@ -8,6 +8,12 @@
 
 **Plan:** the power is in the way, so use ln to bring it down. Find the limit of that, then undo the ln at the end.
 
+<p align="center"><img src="limit-graph.png" alt="The function rising toward a dashed horizontal line at e to the 8" width="560"></p>
+
+The blue curve is our function. As x grows, it gets closer and closer to the orange dashed line. The height of that line is what we're trying to find.
+
+---
+
 ## Step 1: See why it's hard
 
 As x gets huge, the inside gets close to 1 and the power gets huge. A base near 1 pulls the answer toward 1, but a huge power pushes it up. We can't tell who wins just by looking.
@@ -149,20 +155,5 @@ That 8 is where **ln y** goes, not where y goes. To undo ln, make it a power of 
 ```math
 \rule[-1.4em]{0pt}{3.6em} \lim_{x \to \infty} \left(1+\frac{4}{x}\right)^{2x} \enspace=\enspace e^{8}
 ```
-
----
-
-## Check it with a picture
-
-![The function climbing toward e to the 8](limit-graph.png)
-
-The blue curve is the function and the dashed line is the answer, about 2,981. The curve keeps getting closer to the line as x grows.
-
-| x | height of the function |
-|---|---|
-| 10 | 836.7 |
-| 100 | 2,550.7 |
-| 1,000 | 2,933.8 |
-| 100,000 | 2,980.5 |
 
 Does Step 3 make sense, where the multiplication becomes a fraction? That's the easiest place to get lost.
