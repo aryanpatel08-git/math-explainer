@@ -52,12 +52,18 @@ Cancel the x:
 6. **Fraction over a fraction:** show it stacked first, then explain the reciprocal.
 7. **Powers and roots:** show the exponents being added or subtracted, and turn roots into powers.
 8. **Derivatives:** use prime notation, and name the pieces before differentiating.
+9. **Integrals:** simplify first, then plug in the top and bottom numbers as separate steps.
+10. **Minus signs:** put brackets around what is being subtracted, and say which signs flip.
+11. **Graphs:** plus-shaped axes with evenly spaced numbers, purple shading, nothing overlapping, and a short note on what the colours mean.
 
 When a problem needs a proper explanation, Claude also states a plan, explains why each step works, draws an accurate graph if it helps, checks the answer, and asks if you want more detail.
 
-## Worked example
+## Worked examples
 
-[A limit that needs ln and L'Hôpital's Rule](examples/limit-with-ln.md), solved using these rules.
+- [A limit that needs ln and L'Hôpital's Rule](examples/limit-with-ln.md)
+- [The area between two curves](examples/area-between-curves.md)
+
+<p align="center"><img src="examples/area-between-curves.png" alt="Two parabolas on plus-shaped axes with the area between them shaded purple" width="420"></p>
 
 ## Install
 

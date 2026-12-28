@@ -87,10 +87,28 @@ $$\rule[-1.4em]{0pt}{3.6em} \sqrt{x} \enspace=\enspace x^{\dfrac{1}{2}}$$
 
 Use prime notation, unless the problem itself uses another notation or a prime would be unclear, as in implicit differentiation with several variables. For the chain, product and quotient rules, name the pieces first, differentiate each piece separately, then put them together.
 
+### 9. Integrals
+
+Simplify everything inside the integral before integrating. Use the taller spacer `\rule[-1.8em]{0pt}{4.4em}` so the integral sign has room. Then plug in the top number and the bottom number as two separate steps, work each one down to a single value, and subtract them in a step of its own.
+
+$$\rule[-1.8em]{0pt}{4.4em} \int_{-1}^{1} \left[1 ~-~ x^{2}\right] ~dx$$
+
+$$\rule[-1.8em]{0pt}{4.4em} =\enspace \left[x ~-~ \frac{x^{3}}{3}\right]_{-1}^{1}$$
+
+### 10. Minus signs
+
+Sign mistakes are easy to make and hard to spot. Put brackets around whatever is being subtracted, and around any negative number being plugged in. When the brackets come off, say which signs flip.
+
+$$\rule[-1.4em]{0pt}{3.6em} \left(x^{2} ~-~ 1\right) ~-~ \left(2x^{2} ~-~ 2\right)$$
+
+Remove the brackets. Both signs in the second one flip:
+
+$$\rule[-1.4em]{0pt}{3.6em} =\enspace x^{2} ~-~ 1 ~-~ 2x^{2} ~+~ 2$$
+
 ## Full walkthrough
 
 1. **State the problem** on its own line, exactly as given.
-2. **Say the plan** in one or two plain sentences: what is being found and which method gets there.
+2. **Say the plan** in one or two plain sentences: what is being found and which method gets there. If there is a graph, show it here, before Step 1, and say what it shows.
 3. **Work through numbered steps.** For each one, say what is being done, why it is allowed or useful, and show it one move per line.
 4. **Explain why a rule works** the first time it comes up in a problem. After that, name it.
 5. **Give the answer** on its own line, clearly labelled.
@@ -108,7 +126,23 @@ A wrong picture teaches the wrong thing, so:
 - Compute the points from the actual function rather than sketching by feel.
 - Label the axes and the points the explanation mentions.
 - Check that the picture agrees with the worked answer.
-- Say in one sentence what to look at.
+- Look at the finished picture before sending it, and fix anything that overlaps or is hard to read.
+
+### Drawing graphs
+
+Draw graphs the way they look in a math class:
+
+- **Plus-shaped axes:** the x and y axes cross at 0, with arrows on the ends and the letters x and y beside them. Don't use a box with the numbers around the outside.
+- **Numbers on the axes:** label every tick along the axis lines, with a light grid behind.
+- **Even spacing:** use the same scale on both axes so shapes aren't stretched. If the values are too large for that, keep each axis evenly spaced on its own.
+- **Nothing overlapping:** keep numbers and labels off the curves. If a label doesn't fit inside a region, put it outside with an arrow.
+- **Colours:** write each equation in the same colour as its curve. Shade regions purple, or another colour that no curve uses.
+
+### Explaining the graph
+
+Before Step 1, say what the graph shows and name the colours, so the reader knows exactly where to look. Example:
+
+> The purple shaded area on the graph is what we're trying to calculate. The blue curve is its top edge and the orange curve is its bottom edge. The black dots are where the curves meet, so that's where the area starts and stops.
 
 ## Where math formatting doesn't render
 
